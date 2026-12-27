@@ -37,7 +37,7 @@ Rule: find the product's native structure (grid, timeline, ledger, route, map, n
 - Example (Hangzhou site): ink-wash line work and the lake's causeway/route as the structural spine.
 
 ## Reference breakdown for expressive sites
-When references would change a design decision, use supplied examples or inspect relevant live pages. Compare only the dimensions that matter. State when a comparison was unavailable.
+Inspect relevant live pages or supplied examples during the P1 check. Compare devices, tasks and interaction states. State which flows you could not verify.
 - Type: families, sizes (hero/heading/body/caption), weights, line-height, tracking
 - Color: background/surface/text tiers, the single accent and where it appears
 - Space: base unit, section padding, grid columns, margins

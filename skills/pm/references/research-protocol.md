@@ -1,6 +1,6 @@
 # Research for product decisions
 
-Start with the question that could change the decision. Define the relevant region, audience, time window and alternatives. Choose only the lenses that apply.
+Start with the question that could change the decision. Define the relevant region, audience, time window and alternatives. Check all four evidence layers in SKILL.md before deciding. The topics below narrow the questions to ask within each layer.
 
 - Market landscape: size and segments (only from credible sources), trends, how the category is defined, key players.
 - Competitor teardown (include indirect alternatives or keeping the current workflow when relevant): product, form, pricing, target users, positioning, strengths, weaknesses, recent changes.
@@ -25,9 +25,9 @@ Recent changes (last 12 months)
 What it implies for us: copy / avoid / differentiate
 ```
 
-## Synthesis as needed
+## Evidence and synthesis
 - Comparison matrix (rows: criteria that matter to the user's decision, not every feature).
 - Whitespace: needs underserved by all, with evidence strength.
 - Threats and switching barriers.
 - Implications for the decision, with confidence and what would change them.
-- Source list with dates.
+- For each decision, give the P0–P3 findings, dated sources, gaps and access limits. Select additional formats above to fit the task.
