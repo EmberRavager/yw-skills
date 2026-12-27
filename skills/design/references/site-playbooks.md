@@ -18,7 +18,7 @@ Goal: create feeling and trust fast, then lead to one action.
 - Each section carries real, specific information (names, reasons, how long, when best, what to eat/do). Search to confirm; keep sources.
 - Time-sensitive facts (prices, opening hours, reservation rules, events): fetch from an official source, show "as of <date>, source", or say "check the official site before you go". Never state them from memory.
 
-**Imagery (you are online, but be careful)**
+**Imagery (check access and usage rights)**
 Priority order:
 1. User-provided assets.
 2. Openly licensed images (Wikimedia Commons, Unsplash, Pexels): download into the project's `assets/`, do not hotlink; keep a `credits` list (source, author, license) and show attribution where the license requires it. If you cannot download, hotlink only from a stable image CDN and add `onerror` fallbacks.

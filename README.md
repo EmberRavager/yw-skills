@@ -1,33 +1,46 @@
 # yw-skills
 
-一组个人维护的 Codex Skills，把学习新知识、阅读论文、规划产品和设计前端界面的方法整理成可以重复使用的流程。
+八个独立的 Codex Skills。每个目录都包含自己的操作步骤和所需资料，可单独安装。其他技能已内置适用的调研规则，无需预先安装 research。
 
-## Skills
+## 选择技能
 
-| Skill | 用途 | 状态 |
-| --- | --- | --- |
-| [`learn`](skills/learn/SKILL.md) | 学习新主题或读论文。用三句话和知识关系图讲清核心，再通过例子和追问逐步深入。 | 可用 |
-| [`design`](skills/design/SKILL.md) | 设计、重做或评审前端界面。按任务规模设计内容、布局和交互，验收时记录实测结果与待验证项。 | 可用 |
-| [`pm`](skills/pm/SKILL.md) | 梳理产品想法，调研市场和竞品，拆解 MVP 需求，评估方案并撰写 PRD。 | 可用 |
-| [`dev`](skills/dev/SKILL.md) | 实现功能、扩展能力或重构代码。 | 仅有名称和描述 |
-| [`fix`](skills/fix/SKILL.md) | 定位和修复 Bug、失败测试或回归。 | 仅有名称和描述 |
-| [`prompt`](skills/prompt/SKILL.md) | 编写或修改 Agent、系统及 Workflow 节点提示词。 | 仅有名称和描述 |
-| [`review`](skills/review/SKILL.md) | 审查 PR、分支和未提交的代码变更。 | 仅有名称和描述 |
+| Skill | 用途 |
+| --- | --- |
+| [research](skills/research/SKILL.md) | 核实技术结论、比较方案、准备有来源的面试答案。 |
+| [learn](skills/learn/SKILL.md) | 讲解概念和论文，结合例子、练习与反馈。 |
+| [dev](skills/dev/SKILL.md) | 开发功能、重构、验证和验收。 |
+| [fix](skills/fix/SKILL.md) | 复现故障、定位根因和验证修复。 |
+| [review](skills/review/SKILL.md) | 审查代码差异、回归风险和测试覆盖。 |
+| [prompt](skills/prompt/SKILL.md) | 编写和评估 Agent、系统及工作流提示词。 |
+| [pm](skills/pm/SKILL.md) | 调研市场与竞品，拆解需求、评估方案和撰写 PRD。 |
+| [design](skills/design/SKILL.md) | 设计和评审界面，验证交互与响应式布局。 |
 
 ## 在 Codex 中安装
 
-把要安装的那一行粘贴到 Codex 的输入框。
+选择需要的一行粘贴到 Codex。安装后在新对话中调用，若未显示可重启 Codex。已安装的旧副本需自行更新，替换前保留本地改动。
 
 ```text
+$skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/research
 $skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/learn
-$skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/design
+$skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/dev
+$skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/fix
+$skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/review
+$skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/prompt
 $skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/pm
+$skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/design
 ```
 
-安装后，在新对话中输入 Skill 名称和任务。如果选择器里没有出现新 Skill，重启 Codex。
+## 调研与验证
+
+技术问题按需查 P0 官方文档与工程博客、P1 成熟开源项目源码、P2 论文与基准、P3 国内大厂和开发者实践。产品与设计按领域调整来源。简单任务直接处理，争议问题深入查证。访问受限时说明缺口，实测结论只覆盖实际运行的场景。
 
 ```text
+$research 逐题核实 Agent 面试题中的超时、重试和幂等，附源码和适用版本。
 $learn 带我理解 Transformer，从一个可以手推的例子开始。
-$design 为工具执行日志做一个桌面和手机都能用的页面，主要任务是快速找到失败原因。
+$dev 给任务列表加游标分页，保留现有筛选。
+$fix 查清为什么翻到第二页会重复显示第一条数据。
+$review 审查当前 diff 是否会破坏旧客户端。
+$prompt 调整工具调用提示词，防止缺少参数时擅自填值。
 $pm 把这个产品想法拆成 MVP，并列出验收标准。
+$design 为工具执行日志做一个桌面和手机都能用的页面。
 ```

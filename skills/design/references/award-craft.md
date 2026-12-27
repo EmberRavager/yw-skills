@@ -37,7 +37,7 @@ Rule: find the product's native structure (grid, timeline, ledger, route, map, n
 - Example (Hangzhou site): ink-wash line work and the lake's causeway/route as the structural spine.
 
 ## Reference breakdown (do before Step 5 for expressive sites)
-You are online with a browser. Open 2–3 reference sites (user-supplied, or chosen from Awwwards Site of the Day/Nominees in a similar category) and write a spec, not an impression:
+When browsing is unavailable, use supplied references and mark missing comparisons unverified. Otherwise open 2–3 reference sites (user-supplied, or chosen from Awwwards Site of the Day/Nominees in a similar category) and write a spec, not an impression:
 - Type: families, sizes (hero/heading/body/caption), weights, line-height, tracking
 - Color: background/surface/text tiers, the single accent and where it appears
 - Space: base unit, section padding, grid columns, margins

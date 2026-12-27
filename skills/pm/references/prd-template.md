@@ -36,7 +36,7 @@ Ask only if unclear; default to one-pager for ideas and full PRD for committed s
 15. Appendix: research sources and notes
 
 ## Design handoff block (always end a PRD or one-pager with this)
-When invoking `$design`, provide the completed block or the path to this PRD:
+For a standalone design brief or an optional `$design` handoff, provide the completed block or the path to this PRD:
 ```
 Primary goal (one conversion/task):
 Audience and context of use (devices, language, market):

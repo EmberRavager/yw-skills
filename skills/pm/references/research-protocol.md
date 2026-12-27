@@ -1,6 +1,6 @@
 # Mode: Research (market, competitors, users, regulation, feasibility)
 
-Goal: produce decision-grade findings that are sourced, dated and cross-checked. Use multiple agents when the harness supports sub-agents; otherwise run the same steps sequentially.
+Goal: produce decision-grade findings that are sourced, dated and cross-checked. Run roles sequentially by default. Delegate only when explicitly requested and supported.
 
 Contents: Plan · Roles · Brief for each agent · Collect and verify · Competitor profile · Synthesis · Rules
 
