@@ -6,6 +6,7 @@ from pathlib import Path
 FIELDS = {"goal", "stage", "baseline", "risk", "bar", "criteria"}
 STAGES = {"方案", "原型", "产品"}
 TESTS = {"原话", "对照", "反例", "新题", "结果"}
+CHOICES = {"本方案", "最强竞品", "沿用现状", "暂不解决", "证据不足"}
 
 
 def require(condition, reason):
@@ -59,6 +60,11 @@ def check(lock, report):
     paths = set()
     for name, row in sorted(trials.items()):
         paths.add(evidence(row))
+        if name == "对照":
+            choice = row.get("choice")
+            require(words(choice) and choice in CHOICES, "对照需记录有效的用户选择 choice")
+            if choice != "本方案":
+                blocked.append(f"用户选择判断为「{choice}」")
         if row.get("verified") is not True:
             blocked.append(name)
     require(len(paths) == len(TESTS), "各项观察请分别保留原始证据")
@@ -80,7 +86,7 @@ def main(args):
     elif len(args) == 3 and args[0] == "check":
         stage, blocked = check(*args[1:])
         if blocked:
-            print(stage, "暂缓，返工或补证", "、".join(blocked))
+            print(stage, "暂缓送验", "、".join(blocked))
             return 1
         print(stage, "记录检查通过，仍须亲自核对原件、反例和体验")
     else:

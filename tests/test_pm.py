@@ -23,6 +23,7 @@ class Review(unittest.TestCase):
             for name in names:
                 self.write(name, {'fixture': name})
                 self.data[group][name] = dict(finding='synthetic fixture', verified=True, file=name, score=9)
+        self.data['trials']['对照'].update(choice='本方案', finding='原日历需手工协调，试用者下次直接在这里预订')
 
     def write(self, name, data):
         (self.root / name).write_text(json.dumps(data))
@@ -37,6 +38,23 @@ class Review(unittest.TestCase):
 
     def test_records_complete(self):
         self.assertEqual(self.verdict(), 0)
+
+    def test_good_execution_cannot_override_user_choice(self):
+        for row in self.data['checks'].values():
+            row['score'] = 10
+        for choice in ('最强竞品', '沿用现状', '暂不解决', '证据不足'):
+            with self.subTest(choice=choice):
+                self.data['trials']['对照'].update(choice=choice, finding='没有证据表明节约的时间足以抵消迁移成本')
+                self.assertEqual(self.verdict(), 1)
+
+    def test_choice_cannot_be_missing_or_assumed(self):
+        row = self.data['trials']['对照']
+        row.pop('choice')
+        self.assertEqual(self.verdict(), 2)
+        row.update(choice='功能更多')
+        self.assertEqual(self.verdict(), 2)
+        row.update(choice='本方案', verified=False, finding='只知道用户说想试，还没观察到实际选择')
+        self.assertEqual(self.verdict(), 1)
 
     def test_lock_cannot_be_overwritten_by_freeze(self):
         self.assertEqual(self.call('freeze', 'goal', 'lock'), 2)

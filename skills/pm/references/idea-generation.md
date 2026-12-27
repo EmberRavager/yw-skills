@@ -28,14 +28,14 @@ Apply a substitution test. If two ideas have the same buyer, trigger, replacemen
 1. Cluster similar ideas; drop duplicates.
 2. Rate each on: user value, evidence of the problem, differentiation vs alternatives, feasibility/cost for this team, time to a testable version. Compare against keeping the current workflow. Keep evidence strength separate from potential upside. Mark unknowns explicitly.
 3. Check competitor and demand signals where they affect the choice.
-4. Recommend the strongest options, with a test plan for each: riskiest assumption, cheapest experiment, success threshold.
+4. Decide what the target user would choose, including a competitor, their current approach or doing nothing. If no new option earns adoption, say so. Identify the cheapest observation that could change the call.
 
 ## Output
 ```
 Ideas (clustered): name — who/what — why it could fail
 Trade-offs and strongest counterexample for each finalist
 Evidence found (sourced)
-Recommendation: top 1–3, why, confidence, what would change it
+User choice, evidence, confidence, and what would change it
 Next experiment per recommendation
 Questions for you (≤3, with defaults)
 ```

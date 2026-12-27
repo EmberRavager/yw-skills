@@ -10,7 +10,7 @@ Contents: Choose the size · One-pager · Full PRD · Design handoff block · Wr
 Ask only if unclear; default to one-pager for ideas and full PRD for committed scope.
 
 ## One-pager
-1. Problem and who has it (evidence)
+1. Who faces the problem, what they do today and why they would switch (evidence)
 2. Goal and success measure
 3. Proposed solution (one paragraph) and chosen form
 4. Core scenario (trigger → steps → outcome)
@@ -22,7 +22,7 @@ Ask only if unclear; default to one-pager for ideas and full PRD for committed s
 1. Overview: background, goal, success metrics, status, owners (placeholders marked)
 2. Problem statement and evidence (sources)
 3. First users by observable behavior, trigger, workaround, switching cost, non-users, buyer and adoption path. Separate observed evidence from recruitment hypotheses.
-4. Market and competitor summary (sourced, dated)
+4. What would users choose for this task and why? Compare the strongest competing workflow, current habits and doing nothing. Cite dated sources and mark untested claims.
 5. Scenarios (core, supporting, failure paths)
 6. Product form and flow: chosen form and why, relevant alternatives and tradeoffs, autonomy/approval points if an agent acts, and one end-to-end session storyboard (user action → system response → what the user now has)
 7. Requirements table: ID, requirement, trace, priority, acceptance
