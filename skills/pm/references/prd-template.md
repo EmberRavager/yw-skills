@@ -21,7 +21,7 @@ Ask only if unclear; default to one-pager for ideas and full PRD for committed s
 ## Full PRD
 1. Overview: background, goal, success metrics, status, owners (placeholders marked)
 2. Problem statement and evidence (sources)
-3. Users and roles
+3. First users by observable behavior, trigger, workaround, switching cost, non-users, buyer and adoption path. Separate observed evidence from recruitment hypotheses.
 4. Market and competitor summary (sourced, dated)
 5. Scenarios (core, supporting, failure paths)
 6. Product form and flow: chosen form and why, relevant alternatives and tradeoffs, autonomy/approval points if an agent acts, and one end-to-end session storyboard (user action → system response → what the user now has)
@@ -52,7 +52,7 @@ Required interactions and states:
 Constraints (tech stack, performance, accessibility, deadlines):
 Open questions that affect design:
 ```
-Keep the handoff in the requested deliverable.
+Keep the handoff in the requested deliverable. If a prototype is requested, let the reader try the critical decision, a failure and recovery. Link these states to requirement IDs. State exactly what runs live, what is replayed, and what is simulated. A design review does not authorize product acceptance.
 
 ## Writing rules
 - Plain, specific language; one behavior per requirement; measurable acceptance.
