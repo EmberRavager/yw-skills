@@ -11,7 +11,7 @@
 | [dev](skills/dev/SKILL.md) | 开发功能、重构、验证和验收。 |
 | [fix](skills/fix/SKILL.md) | 复现故障、定位根因和验证修复。 |
 | [review](skills/review/SKILL.md) | 审查代码差异、回归风险和测试覆盖。 |
-| [prompt](skills/prompt/SKILL.md) | 编写和评估 Agent、系统及工作流提示词。 |
+| [prompt](skills/prompt/SKILL.md) | 从零设计或优化通用提示词、Agent 指令和工作流模板。 |
 | [pm](skills/pm/SKILL.md) | 调研市场与竞品，拆解需求、评估方案和撰写 PRD。 |
 | [design](skills/design/SKILL.md) | 设计和评审界面，验证交互与响应式布局。 |
 
@@ -53,7 +53,7 @@ $learn 带我理解 Transformer，从一个可以手推的例子开始。
 $dev 给任务列表加游标分页，保留现有筛选。
 $fix 查清为什么翻到第二页会重复显示第一条数据。
 $review 审查当前 diff 是否会破坏旧客户端。
-$prompt 调整工具调用提示词，防止缺少参数时擅自填值。
+$prompt 帮我写一份可复用的提示词，把会议记录整理成团队行动清单。
 $pm 把这个产品想法拆成 MVP，并列出验收标准。
 $design 为工具执行日志做一个桌面和手机都能用的页面。
 ```
