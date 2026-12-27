@@ -5,9 +5,9 @@ Goal: broaden first, then narrow with evidence. Produce options the user would n
 Contents: Inputs · Diverge · Converge · Output
 
 ## Inputs
-Problem space or capability, target users, market, constraints (team, time, data, budget). If thin, run a light Probe and quick Research first.
+Problem space or capability, target users, market, constraints (team, time, data, budget). Clarify only gaps that affect the options.
 
-## Diverge (aim for 8–12 short ideas, 1–2 lines each)
+## Diverge (generate genuinely different options as needed)
 Use several lenses so ideas differ in kind, not wording:
 - Job-to-be-done: the job behind the job; the step before or after the stated one.
 - Adjacent users or segments with the same pain.
@@ -22,8 +22,8 @@ For each idea: one line on who/what/why, and the main reason it might be bad.
 ## Converge
 1. Cluster similar ideas; drop duplicates.
 2. Rate each on: user value, evidence of the problem, differentiation vs alternatives, feasibility/cost for this team, time to a testable version. Use High/Med/Low with a one-line reason; no fake numbers.
-3. Research the top 3–5 for existing competitors and demand signals (standard depth or deeper).
-4. Recommend 2–3, with a test plan for each: riskiest assumption, cheapest experiment, success threshold.
+3. Check competitor and demand signals where they affect the choice.
+4. Recommend the strongest options, with a test plan for each: riskiest assumption, cheapest experiment, success threshold.
 
 ## Output
 ```

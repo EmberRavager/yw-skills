@@ -1,11 +1,11 @@
 # Quality Gates — checkable criteria
 
-Run only the gates required for the task level. Each criterion needs a status and evidence. Use the strongest method available for your verification tier (A = browser, B = scripts, C = static).
+Check criteria affected by the change. Record evidence for key findings and flag anything that needs a browser but could not be verified.
 
 Contents: Product · Content · UX · Visual · Interaction & A11y · Implementation · Asset
 
 ## Product
-- Can state in one sentence: who it is for, what task it serves, why they would use it. (Evidence: your Step 2 notes)
+- Can state in one sentence: who it is for, what task it serves, why they would use it. (Evidence: the product goal)
 - Every stated requirement from the user is addressed or explicitly deferred.
 
 ## Content
@@ -21,7 +21,7 @@ Contents: Product · Content · UX · Visual · Interaction & A11y · Implementa
 - Error path: a failed action tells the user what happened and what to do.
 
 ## Visual
-- Uses the existing design system, or the direction written in Step 5. Colors and fonts come from tokens, not ad-hoc values.
+- Uses the existing design system, or the chosen visual direction. Colors and fonts come from tokens, not ad-hoc values.
 - Clear hierarchy: in the screenshot, the 3 most important elements are the largest or highest-contrast ones. (A only)
 - No more than 2 typefaces and a defined type scale; spacing follows one scale.
 - Each item in the "AI look" checklist (`anti-patterns.md`) is either absent or justified.
@@ -43,7 +43,3 @@ Contents: Product · Content · UX · Visual · Interaction & A11y · Implementa
 - Each asset serves a stated purpose; not decoration only.
 - Consistent style across assets; no AI image presented as a real photo or factual evidence.
 - Images sized/compressed reasonably; layout does not shift on load.
-
-## Tier fallback
-- Tier B: replace visual checks with DOM/computed-style scripts; mark purely aesthetic items NOT VERIFIED.
-- Tier C: mark every render/interaction item NOT VERIFIED and list the 3–5 things the user should check manually.

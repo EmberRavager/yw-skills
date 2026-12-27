@@ -1,6 +1,6 @@
 # Mode: Document (PRD / one-pager)
 
-Write the document from the context built in earlier modes. Do not invent content to fill sections; mark missing parts as Open and list them. Save as a Markdown file in the workspace (e.g. `product/prd-<name>.md`) when file tools exist; otherwise provide it in the reply.
+Use the available product context. Mark material gaps as open. Follow the requested format and save a file only when requested or required by the project.
 
 Contents: Choose the size · One-pager · Full PRD · Design handoff block · Writing rules
 
@@ -24,7 +24,7 @@ Ask only if unclear; default to one-pager for ideas and full PRD for committed s
 3. Users and roles
 4. Market and competitor summary (sourced, dated)
 5. Scenarios (core, supporting, failure paths)
-6. Product form and flow: chosen form and why, 2 rejected alternatives (one line each), autonomy/approval points if an agent acts, and one end-to-end session storyboard (5–8 steps: user action → system response → what the user now has)
+6. Product form and flow: chosen form and why, relevant alternatives and tradeoffs, autonomy/approval points if an agent acts, and one end-to-end session storyboard (user action → system response → what the user now has)
 7. Requirements table: ID, requirement, trace, priority, acceptance
 8. Rules, edge cases, states
 9. Non-functional: performance, security, privacy/compliance, accessibility, localization, cost
@@ -35,7 +35,7 @@ Ask only if unclear; default to one-pager for ideas and full PRD for committed s
 14. Open questions and decisions log
 15. Appendix: research sources and notes
 
-## Design handoff block (always end a PRD or one-pager with this)
+## Design handoff block (include for interface work)
 For a standalone design brief or an optional `$design` handoff, provide the completed block or the path to this PRD:
 ```
 Primary goal (one conversion/task):
@@ -52,11 +52,11 @@ Required interactions and states:
 Constraints (tech stack, performance, accessibility, deadlines):
 Open questions that affect design:
 ```
-Save it in the PRD or in `product/context.md`.
+Keep the handoff in the requested deliverable.
 
 ## Writing rules
 - Plain, specific language; one behavior per requirement; measurable acceptance.
 - Every number, claim or quote is sourced or labeled assumption.
 - Keep decisions and their reasons; keep rejected options in one line each.
 - Do not pad. A short accurate document beats a long vague one.
-- End with the handoff: what design and development should read first.
+- Include relevant design or development handoffs when needed.

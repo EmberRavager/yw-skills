@@ -1,6 +1,6 @@
 # Product brief (one page max)
 
-Write it in your reply for M; save as `docs/brief.md` only for L/XL or if the user asks. Keep each line specific. Mark every unverified line with [A] (assumption) or [?] (unknown); mark searched facts with their source.
+Use relevant prompts to clarify the task. Reuse existing answers, cite external claims and flag consequential assumptions. Save a separate brief only on request.
 
 ```
 Product: one sentence — what it is, for whom
@@ -18,6 +18,6 @@ Assumptions & open questions: top 2–4, most impactful first
 
 ## Rules
 - The primary goal is one thing. If you list three, pick the main one and make the others secondary.
-- Scenarios become your Step 7 test scripts. Write them so you can actually click through them.
+- Scenarios become your interaction checks. Write them so you can actually click through them.
 - Do not invent audience statistics or market facts. State audience as an assumption.
 - If the user replies to the assumptions, update the brief and the affected pages only; do not restart.

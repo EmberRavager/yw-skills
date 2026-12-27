@@ -36,30 +36,30 @@ Rule: find the product's native structure (grid, timeline, ledger, route, map, n
 - Example (agent run page): time, nodes and execution status aligned on one timeline; expanding a failed node shows its input and retry entry. The distinctive element is also what users use to debug.
 - Example (Hangzhou site): ink-wash line work and the lake's causeway/route as the structural spine.
 
-## Reference breakdown (do before Step 5 for expressive sites)
-When browsing is unavailable, use supplied references and mark missing comparisons unverified. Otherwise open 2–3 reference sites (user-supplied, or chosen from Awwwards Site of the Day/Nominees in a similar category) and write a spec, not an impression:
+## Reference breakdown for expressive sites
+When references would change a design decision, use supplied examples or inspect relevant live pages. Compare only the dimensions that matter. State when a comparison was unavailable.
 - Type: families, sizes (hero/heading/body/caption), weights, line-height, tracking
 - Color: background/surface/text tiers, the single accent and where it appears
 - Space: base unit, section padding, grid columns, margins
 - Composition: how each screen's layout differs; what the lead item is
 - Motion: durations, easing, what triggers it, what it reveals
 - Which of the three principles above each site uses, and how
-Record the spec (≤30 lines) in your reply or `docs/style-reference.md` for L/XL. After building, screenshot your result next to the references and list the 3 largest gaps; fix them in one pass.
+Compare the rendered result with the intended direction when possible. Fix meaningful gaps and check the affected areas again.
 
 ## Ambition ladder (choose by what the product needs, not by effort)
 1. Typography + asymmetric grid + scroll reveals + consistent easing: default for most pages.
 2. Add scroll-driven storytelling and choreographed motion (e.g. GSAP / ScrollTrigger, smooth scroll libraries). Use for process/story pages (Principle 2).
 3. Add WebGL/3D only when spatial understanding is the point (product object, map, physical space). Needs a non-3D fallback and a loading plan.
 
-## Craft gate (add to Step 7 for expressive pages)
+## Craft checks for expressive pages
 | Criterion | How to check |
 |---|---|
 | One lead item is unmistakable | Screenshot first viewport: lead item occupies the largest area; name it |
 | Every screen adds one new understanding | Scroll storyboard table matches the real screens |
 | One thread asset runs through the page | Name it; list the screens where it appears |
 | Visual signature comes from the business and is functional | State the domain structure; show where it carries information |
-| Subtraction pass done | List ≥3 decorative items removed or simplified |
-| Side-by-side with references done | Screenshot pair + 3 gaps listed and fixed |
+| Subtraction | Remove distracting decoration where present |
+| Reference comparison, if used | Identify and address material gaps |
 
 ## Boundaries (these weigh most in awards scoring too)
 - Usability and fundamentals first: keep contrast, focus states, `prefers-reduced-motion`, 375px layout, and fast first load. Heavy effects that hurt these are failures, not craft.
