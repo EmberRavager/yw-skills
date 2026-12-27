@@ -1,39 +1,31 @@
 # yw-skills
 
-八个独立的 Codex Skills。每个目录都包含自己的操作步骤和所需资料，可单独安装。其他技能已内置适用的调研规则，无需预先安装 research。
+**8 个可以单独安装的 Codex Skills。** 给一段代码找错、给一个技术判断找依据，或者把一个模糊的想法写成能验收的需求。
 
-## 选择技能
+[安装一个 Skill](#安装一个-skill) · [按任务选工具](#按任务选工具) · [四层调研怎么用](#四层调研怎么用) · [查看全部源码](./skills/)
 
-| Skill | 用途 |
-| --- | --- |
-| [research](skills/research/SKILL.md) | 核实技术结论、比较方案、准备有来源的面试答案。 |
-| [learn](skills/learn/SKILL.md) | 讲解概念和论文，结合例子、练习与反馈。 |
-| [dev](skills/dev/SKILL.md) | 开发功能、重构、验证和验收。 |
-| [fix](skills/fix/SKILL.md) | 复现故障、定位根因和验证修复。 |
-| [review](skills/review/SKILL.md) | 审查代码差异、回归风险和测试覆盖。 |
-| [prompt](skills/prompt/SKILL.md) | 从零设计或优化通用提示词、Agent 指令和工作流模板。 |
-| [pm](skills/pm/SKILL.md) | 调研市场与竞品，拆解需求、评估方案和撰写 PRD。 |
-| [design](skills/design/SKILL.md) | 设计和评审界面，验证交互与响应式布局。 |
+## 安装一个 Skill
 
-## 容易混淆的任务
-
-优先遵循用户指定的技能和交付范围。未指定时按要交付的结果选择主技能。复合任务按阶段衔接，复用已确认的需求、证据和测试结果。下表是分工示例，每个技能都能单独使用。
-
-| 场景 | 任务与分工 |
-| --- | --- |
-| 阅读论文 | 核实实验能否支持结论用 `research`，带读并出练习用 `learn`。 |
-| 选择搜索方案 | 比较引擎延迟和成本用 `research`，判断首版是否值得做搜索用 `pm`。 |
-| 新增搜索 | 确定目标用户、范围与验收标准用 `pm`，设计搜索入口和空状态用 `design`，按定稿接入查询服务用 `dev`。 |
-| 修改搜索页 | 恢复失效的筛选用 `fix`，新增筛选能力用 `dev`，优化筛选交互用 `design`。 |
-| 检查改动 | 开发交付前自查由 `dev` 完成，独立查 PR 回归用 `review`，只评页面易用性用 `design`。仅评审时保留原文件。 |
-| 输出格式错误 | 指令中字段定义冲突用 `prompt`，合法输出被解析器拒绝用 `fix`。 |
-
-## 在 Codex 中安装
-
-选择需要的一行粘贴到 Codex。安装后在新对话中调用，若未显示可重启 Codex。已安装的旧副本需自行更新，替换前保留本地改动。
+例如，你想弄清楚「Agent 发邮件超时，直接重试会不会发两封」。在 Codex 中发送下面这行，安装 [research](skills/research/SKILL.md)。
 
 ```text
 $skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/research
+```
+
+打开新对话，试试这条指令。
+
+```text
+$research 发邮件的 API 等了 10 秒没有响应。请查清哪些条件下可以自动重试，
+哪些情况需要先对账。给出接口文档和 SDK 源码依据，并列出还不能确定的地方。
+只查资料，不实际发送邮件。
+```
+
+一份有用的回答应该能让你找到服务端的幂等约定、SDK 的默认重试行为，以及第一次请求已经成功时如何核对。把服务商和 SDK 版本加进去，就可以查到更具体的证据。
+
+<details>
+<summary>安装其他 7 个 Skill，任选一行复制到 Codex</summary>
+
+```text
 $skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/learn
 $skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/dev
 $skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/fix
@@ -43,17 +35,46 @@ $skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/ski
 $skill-installer install https://github.com/EmberRavager/yw-skills/tree/main/skills/design
 ```
 
-## 调研与验证
+每个目录都带有自己的说明和所需资料。安装 `dev`、`learn` 等技能时，无需先装 `research`。手动安装请保留整个目录，包括其中的 `references/`。
 
-技术问题按需查 P0 官方文档与工程博客、P1 成熟开源项目源码、P2 论文与基准、P3 国内大厂和开发者实践。产品与设计按领域调整来源。简单任务直接处理，争议问题深入查证。访问受限时说明缺口，实测结论只覆盖实际运行的场景。
+</details>
 
-```text
-$research 逐题核实 Agent 面试题中的超时、重试和幂等，附源码和适用版本。
-$learn 带我理解 Transformer，从一个可以手推的例子开始。
-$dev 给任务列表加游标分页，保留现有筛选。
-$fix 查清为什么翻到第二页会重复显示第一条数据。
-$review 审查当前 diff 是否会破坏旧客户端。
-$prompt 帮我写一份可复用的提示词，把会议记录整理成团队行动清单。
-$pm 把这个产品想法拆成 MVP，并列出验收标准。
-$design 为工具执行日志做一个桌面和手机都能用的页面。
-```
+## 按任务选工具
+
+左侧是技能的完整说明，右侧的示例可以直接用作第一条指令。
+
+| 想拿到的结果 | 示例 |
+| --- | --- |
+| [research](skills/research/SKILL.md) · 有来源的判断 | `$research 这篇论文的实验能支持作者的结论吗？指出最关键的一组对照。` |
+| [learn](skills/learn/SKILL.md) · 自己会解释 | `$learn 带我手算一个注意力例子。每一步先让我猜，再展示结果。` |
+| [pm](skills/pm/SKILL.md) · 需求和验收条件 | `$pm 用户找不到旧任务。比较搜索、筛选和收藏，给出首版范围。` |
+| [design](skills/design/SKILL.md) · 页面和交互 | `$design 为任务列表设计搜索入口，补齐加载、无结果和清空条件三种状态。` |
+| [dev](skills/dev/SKILL.md) · 可运行的改动 | `$dev 给任务列表增加游标分页，切页时保留现有筛选。` |
+| [fix](skills/fix/SKILL.md) · 可复现的修复 | `$fix 第二页重复显示第一页的最后一条。先复现，再修复并补回归测试。` |
+| [review](skills/review/SKILL.md) · 独立审查 | `$review 只读审查当前 diff，检查分页改动是否破坏旧客户端，标出文件和行号。` |
+| [prompt](skills/prompt/SKILL.md) · 从零设计或优化通用提示词、Agent 指令和工作流模板 | `$prompt 帮我写一份可复用的提示词，把会议记录整理成团队行动清单。` |
+
+### 同一个问题，该用哪个？
+
+假设你在做搜索页。**要不要做搜索**，用 `pm` 确认谁会用、做到哪一步。**换哪个搜索引擎**，用 `research` 对照延迟、成本和适用条件。**已经能搜，但筛选一切换就失效**，把复现步骤交给 `fix`。
+
+再看一个常见分歧。模型输出的字段一直不对，先比较提示词和解析器的约定。两段指令互相矛盾，交给 `prompt`。返回值符合约定却被解析器拒绝，交给 `fix`。
+
+## 四层调研怎么用
+
+查一个配置项通常只需核对对应版本的文档。做架构取舍、准备面试或遇到有争议的结论时，按问题选择下面几类材料，证据够用就停。
+
+| 优先级 | 依据 | 以「请求超时后能否重试」为例 |
+| --- | --- | --- |
+| P0 | 官方文档、工程博客、标准 | 服务端承诺去重多久？ |
+| P1 | 开源实现与测试 | 客户端重试时是否复用同一个请求标识？ |
+| P2 | 论文、技术报告、基准测试 | 实验覆盖了丢回执的场景吗？ |
+| P3 | 国内团队和开发者的一手复盘 | 线上如何发现重复操作，如何补偿？ |
+
+查不到直接相关的评测，就保留这个缺口。多篇文章引用同一份实验，仍然只有一份证据。详细规则见 [research 的判断与验证流程](skills/research/SKILL.md)。
+
+## 更新与排查
+
+- 安装后找不到技能，先开新对话，仍未出现再重启 Codex。
+- 本地副本不会随仓库更新。升级前先保存自己的改动，再替换对应目录。
+- 反馈问题时附上技能名、去除隐私的示例输入、预期和实际结果。请勿粘贴密钥、内部地址或客户数据。
