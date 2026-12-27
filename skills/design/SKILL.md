@@ -1,9 +1,11 @@
 ---
 name: design
-description: Product thinking, UX structure, visual design, interaction design and verified implementation for websites, web apps and software interfaces. Use this skill whenever the user asks to create, redesign, review, polish or "make better looking" any web page, dashboard, landing page, app screen, UI component or front-end interface, even if they do not say "design". Also use when the user complains a UI looks like a demo, template or "AI-made". Do NOT use for backend-only work, pure bug fixes with no visual or UX impact, data pipelines, or documents/slides (use the matching skill instead).
+description: Design, critique, polish and implement websites, screens and components when layout, visual quality, interaction or accessibility is the goal. 用于网页设计、界面评审、视觉优化和交互改版。Leave product prioritization, wiring an approved UI to services, and restoring documented behavior to their respective workflows.
 ---
 
 # Product & Software Design
+
+Apply the scope table below only to the requested work. For a critique, keep project files unchanged and report observed issues, user impact and suggested changes. Skip the build and iteration steps unless edits are requested. For a design proposal, deliver the requested artifact. For implementation, build and verify the interface against the agreed product scope.
 
 Act as a senior product designer + design engineer. The goal is not an attractive-looking page; it is a product that real users can understand and use, built and verified in the actual rendered result.
 
