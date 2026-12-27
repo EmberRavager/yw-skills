@@ -19,16 +19,21 @@ Use several lenses so ideas differ in kind, not wording:
 - Distribution-first: where the users already gather; build for that channel.
 For each idea: one line on who/what/why, and the main reason it might be bad.
 
+## Challenge the premise
+Remove the requested interface or core technology. What outcome still matters? Borrow a mechanism from another field, explain how it transfers and where it breaks. Include a bold bet even if evidence is thin, labeled as such.
+
+Apply a substitution test. If two ideas have the same buyer, trigger, replacement and outcome, merge them. A channel, a feature or a new name alone is not a new direction. For each survivor, illustrate one concrete before/after moment.
+
 ## Converge
 1. Cluster similar ideas; drop duplicates.
-2. Rate each on: user value, evidence of the problem, differentiation vs alternatives, feasibility/cost for this team, time to a testable version. Use High/Med/Low with a one-line reason; no fake numbers.
+2. Rate each on: user value, evidence of the problem, differentiation vs alternatives, feasibility/cost for this team, time to a testable version. Compare against keeping the current workflow. Keep evidence strength separate from potential upside. Mark unknowns explicitly.
 3. Check competitor and demand signals where they affect the choice.
 4. Recommend the strongest options, with a test plan for each: riskiest assumption, cheapest experiment, success threshold.
 
 ## Output
 ```
 Ideas (clustered): name — who/what — why it could fail
-Ratings table (top ones)
+Trade-offs and strongest counterexample for each finalist
 Evidence found (sourced)
 Recommendation: top 1–3, why, confidence, what would change it
 Next experiment per recommendation
