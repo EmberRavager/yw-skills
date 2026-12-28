@@ -37,7 +37,7 @@ Rule: find the product's native structure (grid, timeline, ledger, route, map, n
 - Example (Hangzhou site): ink-wash line work and the lake's causeway/route as the structural spine.
 
 ## Reference breakdown for expressive sites
-Inspect relevant live pages or supplied examples during the P1 check. Compare devices, tasks and interaction states. State which flows you could not verify.
+When a comparison helps, inspect relevant live pages or supplied examples. Compare devices, tasks and interaction states. State which flows you could not verify.
 - Type: families, sizes (hero/heading/body/caption), weights, line-height, tracking
 - Color: background/surface/text tiers, the single accent and where it appears
 - Space: base unit, section padding, grid columns, margins
@@ -62,6 +62,6 @@ Compare the rendered result with the intended direction when possible. Fix meani
 | Reference comparison, if used | Identify and address material gaps |
 
 ## Boundaries (these weigh most in awards scoring too)
-- Usability and fundamentals first: keep contrast, focus states, `prefers-reduced-motion`, 375px layout, and fast first load. Heavy effects that hurt these are failures, not craft.
+- Usability and fundamentals first: keep contrast, focus states, `prefers-reduced-motion`, layout at supported widths, and fast first load. Heavy effects that hurt these are failures, not craft.
 - Real content, no placeholders or stock-feeling imagery.
 - Keep one idea per page; two competing signature concepts weaken both.

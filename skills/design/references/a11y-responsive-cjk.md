@@ -8,7 +8,7 @@
 - Touch targets ≥ 44px. Respect `prefers-reduced-motion`.
 
 ## Responsive
-- Check 1440, 768, 375px at minimum.
+- Use the project’s target devices. If unspecified, choose representative widths for the intended audience.
 - Mobile is a re-layout: reprioritize content, collapse navigation deliberately, keep the primary action reachable.
 - No horizontal page scroll; wide tables scroll inside their own container or reflow.
 - Fluid type and spacing; no fixed pixel widths on containers.

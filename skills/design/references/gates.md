@@ -1,6 +1,6 @@
 # Quality Gates — checkable criteria
 
-Check criteria affected by the change. Record evidence for key findings and flag anything that needs a browser but could not be verified.
+Check relevant criteria on the devices in scope. Record evidence for key findings and flag anything that needs a browser but could not be verified.
 
 Contents: Product · Content · UX · Visual · Interaction & A11y · Implementation · Asset
 
@@ -15,15 +15,15 @@ Contents: Product · Content · UX · Visual · Interaction & A11y · Implementa
 - Empty, loading and error states exist for each data-driven view.
 
 ## UX
-- Primary action is visible without scrolling at 375px and 1440px, and there is one visually dominant primary action per view. (A: screenshot. B: element position via DOM)
+- The primary action is easy to locate at supported widths. (A: screenshot. B: element position via DOM)
 - The main task can be completed start to finish by clicking through. (A: scripted/manual click path. C: NOT VERIFIED)
 - User can tell where they are (active nav state, page title).
 - Error path: a failed action tells the user what happened and what to do.
 
 ## Visual
 - Uses the existing design system, or the chosen visual direction. Colors and fonts come from tokens, not ad-hoc values.
-- Clear hierarchy: in the screenshot, the 3 most important elements are the largest or highest-contrast ones. (A only)
-- No more than 2 typefaces and a defined type scale; spacing follows one scale.
+- Visual hierarchy reflects the task priority.
+- Type and spacing follow a consistent scale.
 - Each item in the "AI look" checklist (`anti-patterns.md`) is either absent or justified.
 
 ## Interaction & Accessibility
@@ -35,7 +35,7 @@ Contents: Product · Content · UX · Visual · Interaction & A11y · Implementa
 
 ## Implementation
 - App builds/starts without errors; console has no errors on load and on the main flow.
-- No horizontal scroll at 1440 / 768 / 375px. (B: `document.documentElement.scrollWidth <= innerWidth`)
+- No unintended horizontal page scroll at supported widths. (B: `document.documentElement.scrollWidth <= innerWidth`)
 - No overlapping or clipped text/elements in screenshots. (A)
 - Rendered result matches the stated direction (fonts actually loaded, colors applied).
 

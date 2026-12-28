@@ -2,9 +2,9 @@
 
 Goal: expose blind spots early and cheaply, without interrogating the user.
 
-Contents: Lenses · How to ask · Pre-mortem · Output
+Contents: Lenses · How to ask · Pre-mortem
 
-## Lenses (scan all, report only the consequential ones)
+## Lenses (select by decision risk)
 - Job and user: Who exactly has this problem, how often, how painful? Who is the buyer vs the user vs the affected person?
 - Alternatives: What do people do today, including "do nothing", spreadsheets, existing tools, services? Why would they switch?
 - Business: Who pays, how much, why? Unit economics at small scale? What does one run/use cost?
@@ -19,18 +19,9 @@ Contents: Lenses · How to ask · Pre-mortem · Output
 - AI-specific: accuracy needed vs achievable, cost of a wrong output, autonomy and approval points, evaluation, data access, prompt-injection exposure, vendor/model dependence.
 
 ## How to ask
-- Rank gaps by consequence (what would most change the decision or the scope). Ask only the top ≤3 as questions; list the rest as "I will assume X unless you say otherwise".
-- Phrase each as: the gap → why it matters → your default. Example: "Who pays? This decides whether we build for individuals or teams. Default: team leads pay via subscription."
-- Frame as "You may not have considered" without judgment. Never dump a questionnaire.
-- Do not ask what you can find out yourself; research it instead and bring evidence.
 
-## Pre-mortem (use for Fit and for committed plans)
-"Imagine this failed in 12 months. List the 5 most likely causes, ranked by likelihood × impact, and for each the earliest signal and the cheapest mitigation."
+Use available evidence first. Ask about unresolved choices that materially change the decision, explaining the impact. Group independent questions. State consequential assumptions and never infer authorization from silence.
 
-## Output
-```
-Blind spots (ranked): gap — why it matters — evidence or assumption
-Questions for you (≤3): question — default
-Assumed unless you object: list
-Pre-mortem (if relevant): top 5
-```
+## Pre-mortem
+
+For high-impact bets, identify plausible causes of failure, early warning signs and affordable mitigations. Prioritize risks that could change the decision.
